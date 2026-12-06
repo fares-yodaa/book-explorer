@@ -10,7 +10,7 @@ function Home() {
     return (
         <div>
             <img src={welcomeImg} alt="Welcome" />
-            <h1>Welcome to the Book Explorer</h1>
+            <h1>welcome to the book explorer</h1>
         </div>
     )
 }

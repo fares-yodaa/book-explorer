@@ -21,7 +21,7 @@ function BookDetails() {
         return <div>loading...</div>
     }
 
-    let description = 'No description available.'
+    let description = 'no description available.'
     if (typeof book.description === 'string') {
         description = book.description
     } else if (book.description && book.description.value) {
@@ -38,10 +38,10 @@ function BookDetails() {
                     alt={book.title}
                 />
             ) : (
-                <span>No cover</span>
+                <span>no cover</span>
             )}
             <p>
-                <Link to="/books">Back to Books</Link>
+                <Link to="/books">back to books</Link>
             </p>
         </div>
     )

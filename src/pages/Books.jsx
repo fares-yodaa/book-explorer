@@ -16,11 +16,11 @@ function Books() {
     }, []);
 
     if (loading) {
-        return <div>loading...</div>;
+        return <div>loading</div>;
     }
     return <div>
-        <h1>Books</h1>
-        <p>Total: {books.length}</p>
+        <h1>books</h1>
+        <p>total: {books.length}</p>
         <ul>
             {books.map((book) => {
                 const id = book.key.split('/').pop();
@@ -30,7 +30,7 @@ function Books() {
                             {book.cover_i ? (
                                 <img src={`https://covers.openlibrary.org/b/id/${book.cover_i}-M.jpg`} alt={book.title} />
                             ) : (
-                                <span>No cover</span>
+                                <span>no cover</span>
                             )}
                             <h2>{book.title}</h2>
                             <p>{book.author_name && book.author_name[0]}</p>
